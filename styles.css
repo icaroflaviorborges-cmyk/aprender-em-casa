@@ -148,3 +148,4 @@ h2,h3{font-weight:600;margin:22px 0 10px}
 /* ajuste das portas menores */
 .porta.jorge svg,.porta.pais svg{width:40%;max-width:150px}
 .porta.jorge p,.porta.pais p{max-width:16ch}
+@media(max-width:620px){.porta.maria svg{width:48%;max-width:190px;right:10px;top:10px}.porta.maria{min-height:250px}}
